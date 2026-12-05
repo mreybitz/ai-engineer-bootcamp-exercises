@@ -5,12 +5,11 @@ import os
 from dotenv import load_dotenv
 from openai import OpenAI
 
-# Read the address and the key from the .env file, then connect with them.
+# Read the key from the .env file, then connect to OpenAI with it.
 # The key never appears in this file.
 load_dotenv()
 client = OpenAI(
-    base_url=os.environ["LLM_BASE_URL"],
-    api_key=os.environ["LLM_API_KEY"],
+    api_key=os.environ["OPENAI_API_KEY"],
 )
 
 

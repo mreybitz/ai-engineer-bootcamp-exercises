@@ -2,7 +2,7 @@
   "id": "gen-sample-0001",
   "object": "chat.completion",
   "created": 1795476127,
-  "model": "google/gemma-4-26b-a4b-it",
+  "model": "gpt-4.1-mini",
   "choices": [
     {
       "index": 0,
